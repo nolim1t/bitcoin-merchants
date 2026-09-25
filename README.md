@@ -23,6 +23,7 @@ Merchant List - Online
 | email provider    | protonmail                | Onchain             | protonmail.com  protonirockerxow.onion | ✅
 | vpn provider      | satoshi vpn               | Onchain             | satoshivpn.com                 | ✅
 | e-Sim card        | silent.link               | lightning           | https://silent.link/           | ✅
+| e-Sim card        | SimBank                   | Onchain (NOWPayments) | https://www.simbank.com/     | ⚠️
 
 
 Merchant List - Chiang Mai
